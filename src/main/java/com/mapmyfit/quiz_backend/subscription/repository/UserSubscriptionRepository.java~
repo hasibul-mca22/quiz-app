@@ -1,0 +1,4 @@
+package com.mapmyfit.quiz_backend.subscription.repository;
+
+public interface UserSubscriptionRepository {
+}

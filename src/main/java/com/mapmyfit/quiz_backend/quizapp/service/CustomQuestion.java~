@@ -1,0 +1,2 @@
+package com.mapmyfit.quiz_backend.quizapp.service;public interface CustomQuestion {
+}

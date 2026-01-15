@@ -1,0 +1,17 @@
+package com.mapmyfit.quiz_backend.subscription.entity;
+
+import lombok.Data;
+import lombok.NoArgsConstructor;
+import org.springframework.data.annotation.Id;
+import org.springframework.data.mongodb.core.mapping.Document;
+
+@Data
+@NoArgsConstructor
+@Document(collection = "subscription")
+public class Subscription {
+    @Id
+    private String id;
+    private String userId;
+    private double price;
+    private int durationInDays;
+}
